@@ -1,0 +1,45 @@
+:root { --bg: #14102b; --panel: #241d47; --fire: #ff6a1a; --gold: #ffc53d; --text: #fff6ec; --danger: #e5263f; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 500 1.1rem 'Rajdhani', sans-serif; }
+h1 { font-size: 2rem; }
+button, input { font: inherit; padding: .5rem .9rem; border: 0; border-radius: 4px; }
+button { background: var(--fire); color: #1b0b00; font-weight: 700; cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--gold); }
+.notice { padding: 2rem; }
+
+.screen { padding: 2vh 3vw; min-height: 100vh; overflow: hidden; }
+.screen header { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1.5vh; }
+.screen header img { height: 8vh; }
+.screen header h1 { font-size: 5vh; margin-right: auto; }
+.row { display: grid; grid-template-columns: 8% 1fr repeat(4, 11%); align-items: center;
+  height: 5.6vh; margin-bottom: .5vh; padding: 0 2vw; font-size: 3vh; background: var(--panel);
+  clip-path: polygon(1.5% 0, 100% 0, 98.5% 100%, 0 100%); }
+.row.head { background: none; color: var(--gold); }
+.row strong { color: var(--gold); font-size: 3.6vh; }
+.row.leader { background: linear-gradient(90deg, var(--fire), #8a2b12); }
+.row.out { background: #2b2933; color: #9996a6; }
+.row.out span:nth-child(2)::after { content: ' ✕'; color: var(--danger); }
+.banner { position: fixed; left: 0; right: 0; top: 40%; padding: 5vh; text-align: center;
+  font-size: 9vh; font-weight: 700; background: var(--danger); }
+
+.scorer { max-width: 700px; margin: auto; padding: 1rem; }
+.card { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center;
+  background: var(--panel); padding: .8rem; margin-top: .6rem; }
+.card b { flex: 1 1 100%; }
+.card.out { opacity: .6; }
+.scorer nav { display: flex; gap: .5rem; margin-top: 1.5rem; }
+.login { display: grid; gap: .8rem; max-width: 320px; margin: 15vh auto; padding: 1rem; }
+
+a { color: var(--gold); }
+.page { max-width: 1000px; margin: auto; padding: 1rem; }
+.page nav { display: flex; gap: 1.5rem; margin-bottom: 1rem; }
+.top { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0; }
+.top div { background: var(--panel); padding: 1rem; border-top: 4px solid var(--fire); }
+.top div:first-child { border-color: var(--gold); }
+.top strong { color: var(--gold); font-size: 2rem; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .6rem; text-align: left; border-bottom: 1px solid var(--panel); }
+th { color: var(--gold); }
+.player { display: flex; gap: .5rem; align-items: center; flex: 1 1 100%; }
+.player span { flex: 1; }
