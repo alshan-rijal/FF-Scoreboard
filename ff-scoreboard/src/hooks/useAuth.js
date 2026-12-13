@@ -1,11 +1,10 @@
 import { useEffect, useState } from 'react'
-import { Navigate } from 'react-router'
 import { onAuthStateChanged } from 'firebase/auth'
 import { auth } from '../firebase'
 
-export default function ProtectedRoute({ children }) {
+/** undefined while Firebase checks the saved session, null when signed out. */
+export default function useAuth() {
   const [user, setUser] = useState(undefined)
   useEffect(() => onAuthStateChanged(auth, setUser), [])
-  if (user === undefined) return <p className="notice">Checking login…</p>
-  return user ? children : <Navigate to="/login" />
+  return user
 }

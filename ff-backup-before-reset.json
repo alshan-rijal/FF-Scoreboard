@@ -1,0 +1,123 @@
+﻿{
+    "teams":  {
+                  "team1":  {
+                                "name":  "Hacker",
+                                "players":  {
+                                                "p1":  "sdjfh",
+                                                "p2":  "sdjfkh",
+                                                "p3":  "skdjfhs",
+                                                "p4":  "sjdhf",
+                                                "p5":  "sdfnjsd"
+                                            }
+                            },
+                  "team10":  {
+                                 "name":  "Team 10"
+                             },
+                  "team11":  {
+                                 "name":  "Team 11"
+                             },
+                  "team12":  {
+                                 "name":  "Team 12"
+                             },
+                  "team13":  {
+                                 "name":  "Team 13"
+                             },
+                  "team2":  {
+                                "name":  "Team 2",
+                                "players":  {
+                                                "p2":  "fucker",
+                                                "p3":  "hadhsakh",
+                                                "p4":  "adhfafh",
+                                                "p5":  "akjdfshajf"
+                                            }
+                            },
+                  "team3":  {
+                                "name":  "Team 3"
+                            },
+                  "team4":  {
+                                "name":  "Team 4"
+                            },
+                  "team5":  {
+                                "name":  "Team 5"
+                            },
+                  "team6":  {
+                                "name":  "Team 6"
+                            },
+                  "team7":  {
+                                "name":  "Team 7"
+                            },
+                  "team8":  {
+                                "name":  "Team 8"
+                            },
+                  "team9":  {
+                                "name":  "Team 9"
+                            }
+              },
+    "results":  {
+                    "match4":  {
+                                   "team1":  {
+                                                 "alive":  true,
+                                                 "kills":  36,
+                                                 "placement":  0,
+                                                 "playerKills":  {
+                                                                     "p1":  8,
+                                                                     "p3":  3,
+                                                                     "p4":  2,
+                                                                     "p5":  20
+                                                                 }
+                                             },
+                                   "team10":  {
+                                                  "kills":  10,
+                                                  "placement":  0
+                                              },
+                                   "team11":  {
+                                                  "placement":  0
+                                              },
+                                   "team12":  {
+                                                  "kills":  14,
+                                                  "placement":  0
+                                              },
+                                   "team13":  {
+                                                  "placement":  0
+                                              },
+                                   "team2":  {
+                                                 "alive":  true,
+                                                 "kills":  38,
+                                                 "placement":  0,
+                                                 "playerKills":  {
+                                                                     "p2":  23,
+                                                                     "p3":  6,
+                                                                     "p4":  3
+                                                                 }
+                                             },
+                                   "team3":  {
+                                                 "kills":  7,
+                                                 "placement":  0
+                                             },
+                                   "team4":  {
+                                                 "alive":  true,
+                                                 "placement":  0
+                                             },
+                                   "team5":  {
+                                                 "alive":  true,
+                                                 "placement":  0
+                                             },
+                                   "team6":  {
+                                                 "placement":  0
+                                             },
+                                   "team7":  {
+                                                 "placement":  0
+                                             },
+                                   "team8":  {
+                                                 "placement":  0
+                                             },
+                                   "team9":  {
+                                                 "placement":  0
+                                             }
+                               }
+                },
+    "matches":  "null",
+    "live":  {
+                 "currentMatch":  "match4"
+             }
+}

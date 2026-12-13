@@ -14,6 +14,9 @@ export default function useLiveData() {
   return {
     teams: usePath('teams', EMPTY),
     results: usePath('results', EMPTY),
-    currentMatch: usePath('live/currentMatch', 'match1'),
+    matches: usePath('matches', EMPTY),
+    finalTeams: usePath('live/finalTeams', EMPTY),
+    currentMatch: usePath('live/currentMatch', 'g1'),
+    winner: usePath('live/winner', null),
   }
 }
